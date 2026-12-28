@@ -1,0 +1,18 @@
+# generated data (rebuild with run_pipeline.sh, see README)
+src/designs/
+src/graphs/
+src/csv_dataset/
+src/diagrams/
+src/baseline_results/
+src/gnn_results/
+src/results.csv
+src/failures.csv
+src/dup_report.csv
+src/dup_*.csv
+src/gnn_data*.npz
+src/*.log
+# third-party library: bash scripts/get_sky130.sh
+assets/*.lib
+# python
+__pycache__/
+*.pyc

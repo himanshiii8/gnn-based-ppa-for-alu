@@ -1,0 +1,4 @@
+numpy
+scikit-learn
+# a CPU build is enough, e.g.: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
